@@ -23,3 +23,10 @@ Add your GitHub Pages URL here.
 
 ## Run Locally
 Open index.html in your browser.
+## Live Website
+
+https://saransh-core.github.io/MY-SELF/
+
+## Repository
+
+https://github.com/Saransh-Core/MY-SELF
